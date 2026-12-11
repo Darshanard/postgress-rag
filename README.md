@@ -2,6 +2,10 @@
 
 This app builds a Retrieval-Augmented Generation (RAG) chatbot over PostgreSQL tables hosted on AWS.
 
+### **Written By Manoj**
+
+
+
 ## Features
 
 - Connects to PostgreSQL (AWS RDS or any PostgreSQL endpoint).
